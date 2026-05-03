@@ -7,7 +7,7 @@ on:
 
 env:
   # Replace 'ruchiraabeywardhane' with your actual Docker Hub username if it is different
-  IMAGE_NAME: ruchiraabeywardhane/emorrus-redis
+  IMAGE_NAME: emorrus/emorrus-redis
 
 jobs:
   build-and-push:
